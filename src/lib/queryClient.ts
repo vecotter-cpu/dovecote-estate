@@ -51,12 +51,27 @@ const MOCK_HOME_PACKAGES = [
   },
 ];
 
+// Displayed as a sold example, not part of the available-lot records.
+export const SOLD_LOT_2 = {
+  id: "lot-2",
+  name: "Lot 2, Coastal Living",
+  sqm: 678,
+  status: "sold",
+  description: "A generous 678 m² parcel within Dovecote Estate, close to Stanley’s beaches, cafés and coastal attractions.",
+  features: [
+    "Fully serviced with NBN, power and water",
+    "Sealed road access",
+    "Walking distance to the beach, cafés, The Nut and Stanley Golf Club",
+    "Titled and build ready"
+  ]
+};
+
 export const MOCK_LOTS = [
   {
     id: "lot-1",
     name: "Lot 1, Coastal Outlook",
     sqm: 635,
-    price: 254000,
+    price: 210800,
     description: "Entry priced position with northern outlook, rare at this price point.",
     features: [
       "Outlook toward Sawyers Bay",
@@ -73,7 +88,7 @@ export const MOCK_LOTS = [
     id: "lot-12",
     name: "Lot 12, Coastal Aspect",
     sqm: 716,
-    price: 286400,
+    price: 237700,
     description: "The closest position to Sawyers Bay in the release.",
     features: [
       "Closest position to Sawyers Bay in the release",
@@ -90,7 +105,7 @@ export const MOCK_LOTS = [
     id: "lot-8",
     name: "Lot 8, Golf Course",
     sqm: 730,
-    price: 292000,
+    price: 242400,
     description: "The closest lot in the release to Stanley Golf Club.",
     features: [
       "Bordering Stanley Golf Club",
@@ -107,7 +122,7 @@ export const MOCK_LOTS = [
     id: "lot-18",
     name: "Lot 18, Nut Aspect",
     sqm: 769,
-    price: 307600,
+    price: 255300,
     description: "One of only a handful of lots with a direct outlook to The Nut.",
     features: [
       "Outlook toward The Nut",
@@ -123,7 +138,7 @@ export const MOCK_LOTS = [
     id: "lot-13",
     name: "Lot 13, Corner Block",
     sqm: 776,
-    price: 310400,
+    price: 257600,
     description: "The largest building envelope in the release.",
     features: [
       "Corner position with two street frontages",
@@ -136,19 +151,21 @@ export const MOCK_LOTS = [
     status: "available"
   },
   {
-    id: "lot-15",
-    name: "Lot 15, Builder Pathway",
-    sqm: 770,
-    price: 830000,
-    description: "Premium 770m² position, available with a JDR Homes house and land pathway.",
+    id: "lot-24",
+    name: "Lot 24, Builder Pathway",
+    sqm: 714,
+    price: 597500,
+    description: "Compact two bedroom coastal home on a generous 714m² lot, ready for immediate build via JDR Homes.",
     isHouseAndLand: true,
     features: [
-      "Pre matched to a JDR Homes package for buyers seeking a turnkey path",
+      "Two bedroom turnkey JDR Homes package",
+      "Single garage and alfresco",
+      "Entry level turnkey price point",
       "Fully serviced: NBN, power, water, sealed roads",
       "Walking distance to beach, cafés, The Nut and the golf club",
       "Titled and build ready"
     ],
-    bucket: "Builder Pathway",
+    bucket: "Mariner Package",
     status: "available"
   }
 ];

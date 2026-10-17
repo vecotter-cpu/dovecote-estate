@@ -129,6 +129,15 @@ const CARDS: CardData[] = [
     link: "https://www.smh.com.au/traveller/inspiration/this-aussie-road-trip-is-outstanding-even-if-my-car-isn-t-20241205-p5kw3p.html",
   },
   {
+    type: "standard",
+    image: "/images/Stanley_look_out_1776843807058.jpg",
+    imageAlt: "Coastal views from Stanley, Tasmania",
+    publication: "COUNTRY STYLE · HOMES TO LOVE",
+    headline: "The most quaint coastal and country towns to retire in across Tasmania",
+    supportingLine: "Featuring Stanley and Smithton",
+    link: "https://www.homestolove.com.au/lifestyle/retirement-towns-tasmania/",
+  },
+  {
     type: "featured",
     image: "/images/Zivah_article_1776834137978.jpg",
     imageAlt: "Hobart Mercury article: A fresh, modern twist — ZIVAH Stanley by Bridget Clarke",
@@ -365,7 +374,7 @@ export default function NewsSection() {
           </div>
         </div>
 
-        {/* 3×3 Article grid */}
+        {/* Article grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {CARDS.map((card, i) =>
             card.type === "featured" ? (

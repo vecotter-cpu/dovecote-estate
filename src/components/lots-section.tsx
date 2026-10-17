@@ -1,4 +1,5 @@
-import { MOCK_LOTS } from "@/lib/queryClient";
+import { MOCK_LOTS, SOLD_LOT_2 } from "@/lib/queryClient";
+import SoldLotCard from "@/components/sold-lot-card";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -10,26 +11,27 @@ const GALLERY_IMAGES = [
     alt: "Aerial view of Stanley township showing the location of Dovecote Estate in relation to the town centre, supermarket, and Stanley Golf Club.",
   },
   {
-    src: "/images/lots/godfreys-beach-aerial.jpg",
+    src: "/images/lots/godfreys-beach-aerial-lot-2-sold.png",
     alt: "Aerial view of Dovecote Estate looking toward Godfrey's Beach, showing the six released lots.",
   },
   {
-    src: "/images/lots/aerial-straight-back.jpg",
+    src: "/images/lots/aerial-straight-back-lot-2-sold.png",
     alt: "Aerial view of Dovecote Estate from the rear, showing the six released lots within the township.",
   },
   {
-    src: "/images/lots/aerial-golf-course.jpg",
+    src: "/images/lots/aerial-golf-course-lot-2-sold.png",
     alt: "Aerial view of Dovecote Estate looking toward Stanley Golf Course and the coast.",
   },
   {
-    src: "/images/lots/nut-aerial-back.jpg",
+    src: "/images/lots/nut-aerial-back-lot-2-sold.png",
     alt: "Aerial view of Dovecote Estate with The Nut and Stanley township in the background.",
   },
 ];
 
 export default function LotsSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const lots = MOCK_LOTS;
+  // Hide Lot 13 only from this grid; retain its available record.
+  const lots = MOCK_LOTS.filter((lot) => lot.id !== "lot-13");
 
   const scrollToSection = (sectionId: string) => {
     const element = document.querySelector(sectionId);
@@ -216,6 +218,7 @@ export default function LotsSection() {
               </Card>
             );
           })}
+          <SoldLotCard lot={SOLD_LOT_2} />
         </div>
       </div>
     </section>

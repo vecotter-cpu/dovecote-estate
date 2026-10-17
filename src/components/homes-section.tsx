@@ -7,7 +7,8 @@ const PACKAGES = [
     label: "HAVEN FACADE · JDR HOMES",
     description: "Four bedroom family home with double living, alfresco and double garage.",
     specs: "4 Bed · 2 Bath · 2 Living · 2 Car · 246m² home · 770m² lot",
-    price: 830000,
+    price: 777100,
+    hidePrice: true,
     features: [
       "Master with walk in robe and ensuite",
       "Open plan kitchen, dining and living",
@@ -17,7 +18,6 @@ const PACKAGES = [
     pdf: "/pdfs/HL_Lot-15-Dovecote-Estate-Stanley.pdf",
     imageUrl: "/assets/gallery_lot1.png",
     imageAlt: "Hudson 27 by JDR Homes, four bedroom family home with double living, alfresco and double garage.",
-    hidePrice: true,
   },
   {
     id: "lot-24",
@@ -25,7 +25,7 @@ const PACKAGES = [
     label: "GABLES FACADE · JDR HOMES",
     description: "Compact two bedroom coastal home on a generous 714m² lot.",
     specs: "2 Bed · 1 Bath · 1 Living · 1 Car · 134m² home · 714m² lot",
-    price: 646000,
+    price: 597500,
     features: [
       "Two bedrooms with built in robes",
       "Open plan kitchen, dining and lounge",
@@ -99,7 +99,13 @@ export default function HomesSection() {
                 </p>
 
                 {/* Price */}
-                {!pkg.hidePrice && (
+                {pkg.hidePrice ? (
+                <div className="flex items-baseline mb-4">
+                  <span className="font-light italic text-gray-400" style={{ fontFamily: "Inter, sans-serif", fontSize: "1.1rem" }}>
+                    Price on application
+                  </span>
+                </div>
+                ) : (
                 <div className="flex items-baseline justify-between mb-4">
                   <span className="text-2xl font-bold text-caramel" style={{ fontFamily: "Inter, sans-serif" }}>
                     ${pkg.price.toLocaleString()}
