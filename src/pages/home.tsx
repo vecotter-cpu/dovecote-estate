@@ -4,6 +4,7 @@ import HeroSection from "@/components/hero-section";
 import OpportunitySection from "@/components/opportunity-section";
 import ScarcitySection from "@/components/scarcity-section";
 import NewsSection from "@/components/news-section";
+import VideoSection from "@/components/video-section";
 import LotsSection from "@/components/lots-section";
 import HomesSection from "@/components/homes-section";
 import MarinaSection from "@/components/marina-section";
@@ -14,11 +15,11 @@ import Footer from "@/components/footer";
 
 export default function Home() {
   useEffect(() => {
-    document.title = "Dovecote Estate Stanley Tasmania | Residential Land & House Packages From $210,800";
+    document.title = "Dovecote Estate Stanley Tasmania | Residential Land & House Packages From $210,000";
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'A limited release of serviced residential land in Stanley, Tasmania. From $210,800. Walk to beaches, The Nut and the golf club. One of the last coastal land releases in the township.');
+      metaDescription.setAttribute('content', 'A limited release of serviced residential land in Stanley, Tasmania. From $210,000. Walk to beaches, The Nut and the golf club. One of the last coastal land releases in the township.');
     }
   }, []);
 
@@ -31,6 +32,7 @@ export default function Home() {
         <OpportunitySection />
         <ScarcitySection />
         <NewsSection />
+        <VideoSection />
         <LotsSection />
         <HomesSection />
         <LifestyleSection />

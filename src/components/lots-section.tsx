@@ -11,19 +11,19 @@ const GALLERY_IMAGES = [
     alt: "Aerial view of Stanley township showing the location of Dovecote Estate in relation to the town centre, supermarket, and Stanley Golf Club.",
   },
   {
-    src: "/images/lots/godfreys-beach-aerial-lot-2-sold.png",
+    src: "/images/lots/godfreys-beach-aerial-lot-2-mj.png",
     alt: "Aerial view of Dovecote Estate looking toward Godfrey's Beach, showing the six released lots.",
   },
   {
-    src: "/images/lots/aerial-straight-back-lot-2-sold.png",
+    src: "/images/lots/aerial-straight-back-lot-2-mj.png",
     alt: "Aerial view of Dovecote Estate from the rear, showing the six released lots within the township.",
   },
   {
-    src: "/images/lots/aerial-golf-course-lot-2-sold.png",
+    src: "/images/lots/aerial-golf-course-lot-2-mj.png",
     alt: "Aerial view of Dovecote Estate looking toward Stanley Golf Course and the coast.",
   },
   {
-    src: "/images/lots/nut-aerial-back-lot-2-sold.png",
+    src: "/images/lots/nut-aerial-back-lot-2-mj.png",
     alt: "Aerial view of Dovecote Estate with The Nut and Stanley township in the background.",
   },
 ];

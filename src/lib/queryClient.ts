@@ -71,7 +71,7 @@ export const MOCK_LOTS = [
     id: "lot-1",
     name: "Lot 1, Coastal Outlook",
     sqm: 635,
-    price: 210800,
+    price: 210000,
     description: "Entry priced position with northern outlook, rare at this price point.",
     features: [
       "Outlook toward Sawyers Bay",
