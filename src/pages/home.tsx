@@ -28,11 +28,11 @@ export default function Home() {
       <Navigation />
 
       <div>
+        <VideoSection />
         <HeroSection />
         <OpportunitySection />
         <ScarcitySection />
         <NewsSection />
-        <VideoSection />
         <LotsSection />
         <HomesSection />
         <LifestyleSection />
